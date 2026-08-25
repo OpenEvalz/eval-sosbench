@@ -1,0 +1,45 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "sosbench",
+    "slug": "sosbench",
+    "title": "SOS BENCH: Benchmarking Safety Alignment on Scientific Knowledge",
+    "group": "Knowledge",
+    "tags": [],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/sosbench",
+    "inspect_ai": "0.3.260",
+    "eval_version": "2-A",
+    "dependency": ""
+  },
+  "execution": {
+    "class": "plain",
+    "cost_class": "medium",
+    "sandbox": null,
+    "requires_internet": false,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "sosbench",
+      "samples": 3000
+    }
+  ],
+  "total_samples": 3000,
+  "external_assets": [
+    {
+      "type": "huggingface",
+      "source": "SOSBench/SOSBench",
+      "state": "pinned"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
